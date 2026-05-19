@@ -1,0 +1,38 @@
+{
+  "user_id": "我要从上海去北京出差3天",
+  "created_at": "2026-05-19T09:50:23.348701",
+  "updated_at": "2026-05-19T09:53:51.366716",
+  "preferences": [],
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "查询明天的天气",
+      "timestamp": "2026-05-19T09:51:17.101986",
+      "session_id": "647ef1a2"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"天气查询\", \"query_success\": true, \"results\": {\"summary\": \"查询明天的天当前天气：Sunny，气温 22°C，湿度 53%。 未来几日：2026-05-19: Clear ，13~20°C；2026-05-20: Clear ，14~21°C；2026-05-21: Partly Cloudy ，14~19°C\", \"sources\": [{\"url\": \"https://wttr.in\", \"title\": \"wttr.in\"}]}}}]}",
+      "timestamp": "2026-05-19T09:51:18.926576",
+      "session_id": "647ef1a2"
+    },
+    {
+      "role": "user",
+      "content": "北京的住宿标准是多少",
+      "timestamp": "2026-05-19T09:53:48.414326",
+      "session_id": "647ef1a2"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"网络搜索\", \"query_success\": true, \"results\": {\"summary\": \"搜索成功，但摘要生成失败\", \"sources\": [{\"title\": \"关于北京市学生住宿收费标准及管理的通知（试行）\", \"snippet\": \"市民服务热线：12345 · 您访问的链接即将离开“北京市教育委员会”\", \"url\": \"https://jw.beijing.gov.cn/gxhq/tzgg_15516/201703/P020191224782601288249.doc\"}, {\"title\": \"北京大学各国家和地区住宿费、伙食费、公杂费开支标准表-北京大学国际合作部\", \"snippet\": \"May 31, 2024 - 北京大学各国家和地区住宿费、伙食费、公杂费开支标准表 · 北京大学各国家和地区住宿费、伙食费、公杂费开支标准表(1).xlsx\", \"url\": \"https://www.oir.pku.edu.cn/info/1043/2804.htm\"}, {\"title\": \"差旅住宿费 一地一标准_政策解读_中国政府网\", \"snippet\": \"April 18, 2016 - 从公布的差旅住宿费标准明细表来看，部级干部出差到北京、上海的住宿费标准最高，为每人每天1100元；部级干部住宿费标准最低的，是西藏除拉萨市之外的其他地区，每人每天500元。在36个省会城市、直辖市和计划单列市中，司局级干部住宿费标准最高的城市为每人每天650元，最低的城市为每人每天450元。处级及以下干部住宿费标准，不同地区之间的差距较大，标准最高的是500元，最低为200元。\", \"url\": \"https://www.gov.cn/zhengce/2016-04/18/content_5065163.htm\"}, {\"title\": \"北京酒店,北京酒店预订查询,北京宾馆住宿【携程酒店】\", \"snippet\": \"放心找北京酒店的酒店，携程酒店为您提供北京酒店酒店预订、实时酒店价格、特惠酒店预订以及北京酒店住宿推荐，精选了11269家北京酒店酒店、宾馆、青年旅舍、青年旅社、经济连锁酒店、星级酒店供您选择， 网上订北京酒店酒店可享携程更多优惠。如果您是商务人士，可以选择酒店机票套餐预订，从中选择最适合您的北京酒店酒店;如果您是资深驴友，选择您心仪的北京酒店青年旅舍，同时还可查找北京酒店旅游攻略。北京酒店酒店预订，酒店团购，特价酒店，选携程更放心!\", \"url\": \"https://hotels.ctrip.com/hotel/beijing1\"}, {\"title\": \"北京地区高校中职学校学生住宿费标准-教育-北京市发展和改革委员会\", \"snippet\": \"February 8, 2022 - 日期：2022-02-08 来源：北京市发展和改革委员会 · 京价（收）字〔1999〕第014号\", \"url\": \"https://fgw.beijing.gov.cn/bmcx/djcx/jyldj/202003/t20200331_1752806.htm\"}]}}}]}",
+      "timestamp": "2026-05-19T09:53:51.366710",
+      "session_id": "647ef1a2"
+    }
+  ],
+  "trip_history": [],
+  "statistics": {
+    "total_trips": 0,
+    "total_messages": 4,
+    "frequent_destinations": {}
+  }
+}

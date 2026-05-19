@@ -1,0 +1,18 @@
+graph TD
+    User[用户] -->|输入自然语言| CLI[AligoCLI 交互层]
+    CLI -->|携带记忆上下文| IA[IntentionAgent 意图识别]
+    IA -->|生成调度计划| OA[OrchestrationAgent 协调器]
+    OA -->|并行/串行调度| Registry[LazyAgentRegistry 注册器]
+    
+    subgraph 插件化智能体集群
+    Registry -->|动态加载| RAG[RAG知识问答]
+    Registry -->|动态加载| IQ[信息查询]
+    Registry -->|动态加载| IP[行程规划]
+    end
+    
+    RAG & IQ & IP -->|返回结果| OA
+    OA -->|聚合结果| CLI
+    CLI -->|格式化展示| User
+    
+    Memory[(记忆系统)] -.->|提供偏好/历史| IA
+    CLI -.->|存储新对话| Memory

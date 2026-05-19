@@ -1,0 +1,74 @@
+{
+  "user_id": "web_user",
+  "created_at": "2026-05-19T08:48:24.512963",
+  "updated_at": "2026-05-19T09:51:26.941871",
+  "preferences": [],
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "查看北京明天的天气",
+      "timestamp": "2026-05-19T08:49:47.962686",
+      "session_id": "4263878b"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"天气查询\", \"query_success\": false, \"results\": {\"message\": \"天气接口暂时不可用: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)\", \"sources\": [{\"url\": \"https://wttr.in\", \"title\": \"wttr.in\"}]}}}]}",
+      "timestamp": "2026-05-19T08:49:53.309973",
+      "session_id": "4263878b"
+    },
+    {
+      "role": "user",
+      "content": "你好",
+      "timestamp": "2026-05-19T08:52:35.148182",
+      "session_id": "4263878b"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"网络搜索\", \"query_success\": true, \"results\": {\"summary\": \"搜索成功，但摘要生成失败\", \"sources\": [{\"title\": \"你好\", \"snippet\": \"問候是一种人与人（以及动物与动物）或群与群之间表达互相知晓、关心或者显示一种关系（通常密切）或是社会地位的交流方式。问候有时只是在开始对话或在路过时，例如在人行道上。不同文化中的问候方式不同，同一文化中不同社会地位和社会关系的人之间的问候方式也不尽相同，但是，所有已知的人类文化都存在着问候的风俗。人与人见面时的问候可以带有声音，也可以通过肢体的行为来表示，往往涉及两者的结合。本话题不包括军事和仪式上的敬礼，不过包括手势意外的其他仪式。沟通也可以以书面交流的方式表达，例如书信和电子邮件。有些世代和文化有非常复杂的问候仪式，例如问候君主。相反地，秘密结社通常有暗号或晦涩难懂的问候形式，比如秘密握手，允许成员彼此识别。一些语言文化中，同一句话或手势可作为问候以及告别。例：英语的“Good day”、夏威夷语的“Aloha”、希伯来语的“Shalom”印地语的“Namaste”、意大利语的“Ciao”、中文的“你好”。鞠躬和握手也用于问候以及辞别。\", \"url\": \"https://zh.wikipedia.org/wiki/你好\"}, {\"title\": \"English Translation of “你好” | Collins Simplified-English ...\", \"snippet\": \"Learn how to say hello in Chinese and other languages with Collins online dictionary. Find out the meaning, pronunciation, synonyms, sentences and grammar of \\\"你好\\\" and related words.\", \"url\": \"https://www.collinsdictionary.com/dictionary/chinese-english/你好\"}, {\"title\": \"你好 - Wiktionary, the free dictionary\", \"snippet\": \"Dec 25, 2025 · Interjection 你好 ニイハオ or 你好 ニーハオ • (nīhao) (informal, rare) hi, hello (in a Chinese context)\", \"url\": \"https://en.wiktionary.org/wiki/你好\"}, {\"title\": \"How to Say \\\"Hello\\\" in Mandarin Chinese - ThoughtCo\", \"snippet\": \"Apr 30, 2025 · The Mandarin word for ' hello ' is 你好, pronounced as 'nǐ hǎo', meaning 'you good'. Use 你好 (nǐ hǎo) with friends and 您好 (nín hǎo) with elders or superiors in China.\", \"url\": \"https://www.thoughtco.com/saying-hello-2279366\"}, {\"title\": \"你好（汉语词语）_百度百科\", \"snippet\": \"你好 是汉语常用问候语，拼音为nǐ hǎo，注音为ㄋㄧˇ ㄏㄠˇ，主要用于非熟人交流场景的礼貌性打招呼或请教问题前的问候，其外文对应表达涵盖12种语言版本，包括英文Hello、法文Bonjour、俄文Привет等。\", \"url\": \"https://baike.baidu.com/item/你好/32416\"}]}}}]}",
+      "timestamp": "2026-05-19T08:52:48.182745",
+      "session_id": "4263878b"
+    },
+    {
+      "role": "user",
+      "content": "你好",
+      "timestamp": "2026-05-19T09:48:25.002485",
+      "session_id": "4263878b"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"网络搜索\", \"query_success\": true, \"results\": {\"summary\": \"搜索成功，但摘要生成失败\", \"sources\": [{\"title\": \"你好\", \"snippet\": \"問候是一种人与人（以及动物与动物）或群与群之间表达互相知晓、关心或者显示一种关系（通常密切）或是社会地位的交流方式。问候有时只是在开始对话或在路过时，例如在人行道上。不同文化中的问候方式不同，同一文化中不同社会地位和社会关系的人之间的问候方式也不尽相同，但是，所有已知的人类文化都存在着问候的风俗。人与人见面时的问候可以带有声音，也可以通过肢体的行为来表示，往往涉及两者的结合。本话题不包括军事和仪式上的敬礼，不过包括手势意外的其他仪式。沟通也可以以书面交流的方式表达，例如书信和电子邮件。有些世代和文化有非常复杂的问候仪式，例如问候君主。相反地，秘密结社通常有暗号或晦涩难懂的问候形式，比如秘密握手，允许成员彼此识别。一些语言文化中，同一句话或手势可作为问候以及告别。例：英语的“Good day”、夏威夷语的“Aloha”、希伯来语的“Shalom”印地语的“Namaste”、意大利语的“Ciao”、中文的“你好”。鞠躬和握手也用于问候以及辞别。\", \"url\": \"https://zh.wikipedia.org/wiki/你好\"}, {\"title\": \"[4K] 你 好 歌 (Hello Song) | Chinese Greeting & Numbers - YouTube\", \"snippet\": \"About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How...\", \"url\": \"https://www.youtube.com/watch?v=6VR4bW2nX_4\"}, {\"title\": \"Mandarin Chinese Hello Song - Nǐ hǎo, Hello | 儿童歌曲 - 你 好 - YouTube\", \"snippet\": \"\", \"url\": \"https://www.youtube.com/watch?v=uLkRmHVpC4Q\"}, {\"title\": \"quora.com/What-is-the-difference-between- 你 好 -Nǐ-hǎo-and- 你 好 吗-nǐ...\", \"snippet\": \"Related What is the difference between 你 好 (Nǐ hǎo) and 你 好 吗 (nǐ hǎo ma)?\", \"url\": \"https://www.quora.com/What-is-the-difference-between-你好-Nǐ-hǎo-and-你好吗-nǐ-hǎo-ma\"}, {\"title\": \"8 Most Common Ways to Say Hello in Chinese\", \"snippet\": \"The most common way to say hello in Chinese is 你 好 (nǐ hǎo). In this word, \\\" 你 nǐ\\\" means \\\"you\\\", and \\\" 好 hǎo\\\" means \\\"good\\\". 你 好 (nǐ hǎo) - hello.\", \"url\": \"https://www.linkedin.com/pulse/8-most-common-ways-say-hello-chinese-thatsmandarin-aolnc\"}]}}}]}",
+      "timestamp": "2026-05-19T09:48:31.549225",
+      "session_id": "4263878b"
+    },
+    {
+      "role": "user",
+      "content": "我要从上海去北京出差3天",
+      "timestamp": "2026-05-19T09:48:56.118419",
+      "session_id": "fc114b2a"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"网络搜索\", \"query_success\": true, \"results\": {\"summary\": \"搜索成功，但摘要生成失败\", \"sources\": [{\"title\": \"map.baidu.com\", \"snippet\": \"北 京 时间 北 京 时间.\", \"url\": \"http://map.baidu.com/\"}, {\"title\": \"Google\", \"snippet\": \"\", \"url\": \"https://www.google.com/\"}, {\"title\": \"qoder.com\", \"snippet\": \"Application error: a client-side exception has occurred (see the browser console for more information).\", \"url\": \"https://qoder.com/\"}, {\"title\": \"Apple (中国大陆) - 官方网站\", \"snippet\": \"Apple 全球开发者大会 北 京 时间 6 月 9 日至 13 日，线 上 见。 进一步了解.\", \"url\": \"https://www.apple.com.cn/\"}, {\"title\": \"來 北 京 必嚐的六大美食 | Nomad eSIM\", \"snippet\": \"來 北 京 必嚐的六大美食. 了解 北 京 有什麼好吃的！ 說到 北 京 的美食， 我 們首先想到的或許是標誌性的 北 京 烤鴨。使用 Nomad Travel eSIM 卡在 北 京 保持聯繫.\", \"url\": \"https://www.nomadesim.com/zh-hant/destination-guides/top-6-must-try-food-in-beijing\"}]}}}]}",
+      "timestamp": "2026-05-19T09:48:59.732973",
+      "session_id": "fc114b2a"
+    },
+    {
+      "role": "user",
+      "content": "查询明天的天气",
+      "timestamp": "2026-05-19T09:51:25.488929",
+      "session_id": "fc114b2a"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"status\": \"completed\", \"intention\": {\"intents\": [{\"type\": \"information_query\", \"confidence\": 0.5, \"description\": \"默认查询意图\", \"reason\": \"无法解析用户意图，使用默认策略\"}], \"key_entities\": {}}, \"agents_executed\": 1, \"results\": [{\"agent_name\": \"information_query\", \"priority\": 1, \"status\": \"success\", \"data\": {\"query_type\": \"天气查询\", \"query_success\": true, \"results\": {\"summary\": \"查询明天的天当前天气：Sunny，气温 22°C，湿度 53%。 未来几日：2026-05-19: Clear ，13~20°C；2026-05-20: Clear ，14~21°C；2026-05-21: Partly Cloudy ，14~19°C\", \"sources\": [{\"url\": \"https://wttr.in\", \"title\": \"wttr.in\"}]}}}]}",
+      "timestamp": "2026-05-19T09:51:26.941860",
+      "session_id": "fc114b2a"
+    }
+  ],
+  "trip_history": [],
+  "statistics": {
+    "total_trips": 0,
+    "total_messages": 10,
+    "frequent_destinations": {}
+  }
+}
